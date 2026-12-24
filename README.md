@@ -8,7 +8,7 @@ So far that means automated takeoffs, 3D trim catalogs, and creative websites to
 My journey with construction started on the job site, then I spent 5 years selling and learning the products. Now I'm
 optimizing the workflows and people that do both.
 
-**Out in the open**
+**Live projects**
 
 - [Heelcut](https://heelcut.com): measure a set of plans, see the house framed in 3D, get the material list (sign-in only for now)
 - [Four Corners trim catalog](https://trim.fcarchitectural.com): 669 profiles, in 3D or installed in a room
