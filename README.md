@@ -13,5 +13,3 @@ optimizing the workflows and people that do both.
 - [Four Corners trim catalog](https://trim.fcarchitectural.com): 669 profiles, in 3D or installed in a room
 - [Atlantic Wholesale trim catalog](https://atlanticws.com/catalog): 441 profiles with drawings and spec sheets
 - [Four Corners Architectural](https://fcarchitectural.com): windows and doors
-
-**After hours:** a Charleston peninsula you can walk, drive and fly around, built in Unreal Engine from real maps.
