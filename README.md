@@ -1,4 +1,4 @@
-![Reese Smith, Charleston, South Carolina: the name drawn as a floor plan, framed in lumber stud by stud, and lit from inside](reese-smith.svg)
+![Reese Smith, Charleston, South Carolina: the name being framed in lumber on the Charleston peninsula at night, with light running to it along the real streets from small houses under construction all over the city](reese-smith.svg)
 
 **Bespoke software and automations for people that are too valuable to spend their day staring at a monitor. Spend more time
 building & selling, and let me do the rest.**
