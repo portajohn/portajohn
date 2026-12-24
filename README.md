@@ -10,6 +10,7 @@ optimizing the workflows and people that do both.
 
 **Out in the open**
 
+- [Heelcut](https://heelcut.com): measure a set of plans, see the house framed in 3D, get the material list (sign-in only for now)
 - [Four Corners trim catalog](https://trim.fcarchitectural.com): 669 profiles, in 3D or installed in a room
 - [Atlantic Wholesale trim catalog](https://atlanticws.com/catalog): 441 profiles with drawings and spec sheets
 - [Four Corners Architectural](https://fcarchitectural.com): windows and doors
